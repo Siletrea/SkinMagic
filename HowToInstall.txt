@@ -1,0 +1,13 @@
+1. unzip skinMagic_py3.zip and copy "skinMagic" folder to maya script path under Windows user path
+i.e.
+    "C:\Users\USER_NAME\Documents\maya\scripts"
+    when correct, skinMagic.py will locate at
+    "C:\Users\USER_NAME\Documents\maya\scripts\skinMagic\skinMagic.py"
+
+2. run Python command below in maya, should open Tool now (keep the "r" before path)
+    exec(open(r'C:\Users\USER_NAME\Documents\maya\scripts\skinMagic\skinMagic.py').read())
+
+3. creat a shortcut icon with shelf button on the tool, that can open tool easier next time
+
+
+Note: Plz double check the file path when met error
